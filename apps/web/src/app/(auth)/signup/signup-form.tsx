@@ -30,6 +30,10 @@ export default function SignupForm() {
             <Input id="email" name="email" type="email" placeholder="you@example.com" required />
           </div>
           <div className="space-y-2">
+            <Label htmlFor="full_name">Full Name</Label>
+            <Input id="full_name" name="full_name" type="text" placeholder="Full Name" required />
+          </div>
+          <div className="space-y-2">
             <Label htmlFor="password">Password</Label>
             <Input id="password" name="password" type="password" placeholder="Create a password" required />
           </div>
